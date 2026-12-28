@@ -18,9 +18,9 @@ android {
     signingConfigs {
         release {
             storeFile file("release.keystore")
-            storePassword "peerlesspassword"
-            keyAlias "peerlesskey"
-            keyPassword "peerlesspassword"
+            storePassword System.getenv("STORE_PASSWORD")
+            keyAlias System.getenv("KEY_ALIAS")
+            keyPassword System.getenv("KEY_PASSWORD")
         }
     }
 
